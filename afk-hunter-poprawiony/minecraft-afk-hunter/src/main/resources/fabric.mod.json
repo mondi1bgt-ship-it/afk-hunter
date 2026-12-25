@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "afk_hunter",
+  "version": "${version}",
+  "name": "AFK Hunter",
+  "description": "Client-side PvE hunting assistant with an in-game GUI.",
+  "authors": ["AFK Hunter"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.afkhunter.AfkHunterClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
