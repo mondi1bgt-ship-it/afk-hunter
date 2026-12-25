@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.afkhunter.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["OutlineMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
